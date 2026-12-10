@@ -1,4 +1,3 @@
-
 export function kontrol(sicaklik) {
     if (sicaklik > 8) {
         return "Riskli";
