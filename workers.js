@@ -19,5 +19,5 @@ export default {
  console.log("Sicaklik:", sicaklik, "Sonuc:", sonuc);
  return new Response("Sonuc: " + sonuc);
  }
-};
+}
 
